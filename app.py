@@ -3,9 +3,9 @@ from flask import Flask, render_template
 app = Flask(__name__)
 
 products = [
-    {"id": 1, "name": "Wireless Earbuds", "price": 2999, "img": "https://via.placeholder.com/150"},
+    {"id": 1, "name": "Wired Earbuds", "price": 2999, "img": "https://via.placeholder.com/150"},
     {"id": 2, "name": "Smart Watch", "price": 4999, "img": "https://via.placeholder.com/150"},
-    {"id": 3, "name": "Bluetooth Speakers", "price": 1999, "img": "https://via.placeholder.com/150"},
+    {"id": 3, "name": "Bluetooth mic", "price": 1999, "img": "https://via.placeholder.com/150"},
 ]
 
 @app.route('/')
